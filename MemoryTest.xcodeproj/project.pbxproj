@@ -7,6 +7,12 @@
 	objects = {
 
 /* Begin PBXBuildFile section */
+		C223760A2E0155AF00FA6930 /* mach_excServer.cc in Sources */ = {isa = PBXBuildFile; fileRef = C22376092E0155AF00FA6930 /* mach_excServer.cc */; };
+		C25125732D731EEC0000FAFF /* foo.S in Sources */ = {isa = PBXBuildFile; fileRef = C25125722D731EE60000FAFF /* foo.S */; };
+		C26B89EE2E03E8D600812C4A /* utils_macos.cc in Sources */ = {isa = PBXBuildFile; fileRef = C26B89ED2E03E8D600812C4A /* utils_macos.cc */; };
+		C26B89F12E03EA5200812C4A /* jit_test.cc in Sources */ = {isa = PBXBuildFile; fileRef = C26B89F02E03EA4D00812C4A /* jit_test.cc */; };
+		C27256CE2DF9853400C1325F /* mach_excUser.c in Sources */ = {isa = PBXBuildFile; fileRef = C27256CC2DF9853400C1325F /* mach_excUser.c */; };
+		C27256CF2DF9853400C1325F /* mach_excServer.c in Sources */ = {isa = PBXBuildFile; fileRef = C27256CB2DF9853400C1325F /* mach_excServer.c */; };
 		C30D8A442A1E6EAA00C96B35 /* AppDelegate.m in Sources */ = {isa = PBXBuildFile; fileRef = C30D8A432A1E6EAA00C96B35 /* AppDelegate.m */; };
 		C30D8A472A1E6EAA00C96B35 /* DocumentBrowserViewController.m in Sources */ = {isa = PBXBuildFile; fileRef = C30D8A462A1E6EAA00C96B35 /* DocumentBrowserViewController.m */; };
 		C30D8A4A2A1E6EAA00C96B35 /* DocumentViewController.m in Sources */ = {isa = PBXBuildFile; fileRef = C30D8A492A1E6EAA00C96B35 /* DocumentViewController.m */; };
@@ -39,6 +45,16 @@
 /* End PBXContainerItemProxy section */
 
 /* Begin PBXFileReference section */
+		C22376092E0155AF00FA6930 /* mach_excServer.cc */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = mach_excServer.cc; sourceTree = "<group>"; };
+		C25125722D731EE60000FAFF /* foo.S */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.asm; path = foo.S; sourceTree = "<group>"; };
+		C26B89ED2E03E8D600812C4A /* utils_macos.cc */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = utils_macos.cc; sourceTree = "<group>"; };
+		C26B89EF2E03E8DA00812C4A /* utils_macos.hpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.h; path = utils_macos.hpp; sourceTree = "<group>"; };
+		C26B89F02E03EA4D00812C4A /* jit_test.cc */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = jit_test.cc; sourceTree = "<group>"; };
+		C27256CA2DF9853400C1325F /* mach_exc.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = mach_exc.h; sourceTree = "<group>"; };
+		C27256CB2DF9853400C1325F /* mach_excServer.c */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.c; path = mach_excServer.c; sourceTree = "<group>"; };
+		C27256CC2DF9853400C1325F /* mach_excUser.c */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.c; path = mach_excUser.c; sourceTree = "<group>"; };
+		C27256CD2DF9853400C1325F /* MachExceptionsServer.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = MachExceptionsServer.h; sourceTree = "<group>"; };
+		C2E5F34C2D6DD155006999A1 /* MemoryTest.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = MemoryTest.entitlements; sourceTree = "<group>"; };
 		C30D8A3F2A1E6EAA00C96B35 /* MemoryTest.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = MemoryTest.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		C30D8A422A1E6EAA00C96B35 /* AppDelegate.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = AppDelegate.h; sourceTree = "<group>"; };
 		C30D8A432A1E6EAA00C96B35 /* AppDelegate.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = AppDelegate.m; sourceTree = "<group>"; };
@@ -110,6 +126,16 @@
 		C30D8A412A1E6EAA00C96B35 /* MemoryTest */ = {
 			isa = PBXGroup;
 			children = (
+				C26B89F02E03EA4D00812C4A /* jit_test.cc */,
+				C26B89EF2E03E8DA00812C4A /* utils_macos.hpp */,
+				C26B89ED2E03E8D600812C4A /* utils_macos.cc */,
+				C22376092E0155AF00FA6930 /* mach_excServer.cc */,
+				C27256CA2DF9853400C1325F /* mach_exc.h */,
+				C27256CB2DF9853400C1325F /* mach_excServer.c */,
+				C27256CC2DF9853400C1325F /* mach_excUser.c */,
+				C27256CD2DF9853400C1325F /* MachExceptionsServer.h */,
+				C25125722D731EE60000FAFF /* foo.S */,
+				C2E5F34C2D6DD155006999A1 /* MemoryTest.entitlements */,
 				C30D8A422A1E6EAA00C96B35 /* AppDelegate.h */,
 				C30D8A432A1E6EAA00C96B35 /* AppDelegate.m */,
 				C30D8A7D2A1E6FFD00C96B35 /* foo.h */,
@@ -277,10 +303,16 @@
 			buildActionMask = 2147483647;
 			files = (
 				C30D8A7F2A1E6FFD00C96B35 /* foo.c in Sources */,
+				C26B89F12E03EA5200812C4A /* jit_test.cc in Sources */,
 				C30D8A582A1E6EAB00C96B35 /* main.m in Sources */,
 				C30D8A4D2A1E6EAA00C96B35 /* Document.m in Sources */,
+				C26B89EE2E03E8D600812C4A /* utils_macos.cc in Sources */,
+				C25125732D731EEC0000FAFF /* foo.S in Sources */,
 				C30D8A472A1E6EAA00C96B35 /* DocumentBrowserViewController.m in Sources */,
 				C30D8A4A2A1E6EAA00C96B35 /* DocumentViewController.m in Sources */,
+				C223760A2E0155AF00FA6930 /* mach_excServer.cc in Sources */,
+				C27256CE2DF9853400C1325F /* mach_excUser.c in Sources */,
+				C27256CF2DF9853400C1325F /* mach_excServer.c in Sources */,
 				C30D8A442A1E6EAA00C96B35 /* AppDelegate.m in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
@@ -452,9 +484,14 @@
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
-				CODE_SIGN_STYLE = Automatic;
+				CODE_SIGN_ALLOW_ENTITLEMENTS_MODIFICATION = YES;
+				CODE_SIGN_ENTITLEMENTS = MemoryTest/MemoryTest.entitlements;
+				CODE_SIGN_IDENTITY = "Apple Development";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "iPhone Developer";
+				CODE_SIGN_STYLE = Manual;
 				CURRENT_PROJECT_VERSION = 1;
-				DEVELOPMENT_TEAM = SGAF77B4L2;
+				DEVELOPMENT_TEAM = "";
+				"DEVELOPMENT_TEAM[sdk=iphoneos*]" = EQHXZ8M8AV;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_FILE = MemoryTest/Info.plist;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
@@ -471,6 +508,8 @@
 				MARKETING_VERSION = 1.0;
 				PRODUCT_BUNDLE_IDENTIFIER = sdfhljasdfjkldsfgkljgdfklj;
 				PRODUCT_NAME = "$(TARGET_NAME)";
+				PROVISIONING_PROFILE_SPECIFIER = "";
+				"PROVISIONING_PROFILE_SPECIFIER[sdk=iphoneos*]" = "Google Development";
 				SWIFT_EMIT_LOC_STRINGS = YES;
 				TARGETED_DEVICE_FAMILY = "1,2";
 			};
@@ -481,9 +520,14 @@
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
-				CODE_SIGN_STYLE = Automatic;
+				CODE_SIGN_ALLOW_ENTITLEMENTS_MODIFICATION = YES;
+				CODE_SIGN_ENTITLEMENTS = MemoryTest/MemoryTest.entitlements;
+				CODE_SIGN_IDENTITY = "Apple Development";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "iPhone Developer";
+				CODE_SIGN_STYLE = Manual;
 				CURRENT_PROJECT_VERSION = 1;
-				DEVELOPMENT_TEAM = SGAF77B4L2;
+				DEVELOPMENT_TEAM = "";
+				"DEVELOPMENT_TEAM[sdk=iphoneos*]" = EQHXZ8M8AV;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_FILE = MemoryTest/Info.plist;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
@@ -500,6 +544,8 @@
 				MARKETING_VERSION = 1.0;
 				PRODUCT_BUNDLE_IDENTIFIER = sdfhljasdfjkldsfgkljgdfklj;
 				PRODUCT_NAME = "$(TARGET_NAME)";
+				PROVISIONING_PROFILE_SPECIFIER = "";
+				"PROVISIONING_PROFILE_SPECIFIER[sdk=iphoneos*]" = "Google Development";
 				SWIFT_EMIT_LOC_STRINGS = YES;
 				TARGETED_DEVICE_FAMILY = "1,2";
 			};

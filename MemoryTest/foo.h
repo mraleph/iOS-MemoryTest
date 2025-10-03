@@ -10,6 +10,6 @@
 
 #include <stdio.h>
 
-void foo(void);
+void RunJitTest(void);
 
 #endif /* foo_h */
